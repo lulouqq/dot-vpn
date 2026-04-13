@@ -1,6 +1,6 @@
 # 🔐 VPN Telegram Bot
 
-This project is a simple VPN management system with a Telegram bot interface.
+This project is a backend-focused VPN management system with a Telegram bot interface.
 
 It allows users to interact with a VPN server through a bot and receive configuration files for connection.
 
